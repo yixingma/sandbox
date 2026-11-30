@@ -3,7 +3,8 @@ package com.matcha.leetcode.geometry;
 /**
  * 1344. Angle Between Hands of a Clock
  * <p>
- * Given two numbers, hour and minutes, return the smaller angle (in degrees) formed between
+ * Given two numbers, hour and minutes, return the smaller angle (in degrees)
+ * formed between
  * the hour and the minute hand.
  * Answers within 10^-5 of the actual value will be accepted.
  * <p>
@@ -27,7 +28,7 @@ public class LC1344_AngleBetweenHandsOfClock {
      * Space Complexity: O(1).
      */
     public double angleClock(int hour, int minutes) {
-        // Minute hand moves 360 degrees in 60 minutes -> 6 degrees per minute.
+        // Minute hand moves 360 degrees in 60 minutes -> 6 degrees per minute. 360/60
         double minuteAngle = minutes * 6.0;
 
         // Hour hand moves 360 degrees in 12 hours -> 30 degrees per hour.

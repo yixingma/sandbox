@@ -1,4 +1,4 @@
-package com.matcha.leetcode.word_pattern_match;
+package com.matcha.leetcode.word_pattern_match.back_tracking;
 
 import java.util.ArrayList;
 import java.util.List;
